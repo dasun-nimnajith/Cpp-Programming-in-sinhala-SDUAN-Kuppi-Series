@@ -1,2 +1,16 @@
-# Cpp-Programming-in-sinhala-SDUAN-Kuppi-Series
-C++ Programming Kuppi Series (Sinhala) source codes &amp; study materials by SDUAN.
+# C++ Programming in Sinhala — SDUAN Kuppi Series
+
+Source code files and learning resources for **SDUAN** (*Smart Digital Unified Applications & Networks*) C++ Programming Kuppi sessions in Sinhala.
+
+## Episodes
+
+- **[Episode 01 — Introduction to C++, Algorithms & Code::Blocks](./Episode-01-Introduction-CodeBlocks)**
+- **[Episode 02 — Variables, Data Types, Constants & User Input (`cin`)](./Episode-02-Variables-DataTypes-UserInput)**
+
+## How to Use
+1. Open an episode folder above and click any `.cpp` file to view syntax-highlighted code directly in your browser or phone.
+2. Download or copy the code into **Code::Blocks** (or your preferred C++ IDE), build, and run.
+
+## Community & Updates
+- **YouTube:** - https://youtube.com/@sduanmedia?si=-YwjCM5HDHjSyvRu
+- **Announcements & Notes:** SDUAN WhatsApp Channel-  https://whatsapp.com/channel/0029Vb9Zhc49mrGZtC4fXB43

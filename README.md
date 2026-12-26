@@ -7,7 +7,7 @@ Source code files and learning resources for **SDUAN** (*Smart Digital Unified A
 - **[Episode 01 — Introduction to C++, Algorithms & Code::Blocks](./Episode-01-Introduction-CodeBlocks)**
 - **[Episode 02 — Variables, Data Types, Constants & User Input (`cin`)](./Episode-02-Variables-DataTypes-UserInput)**
 - * [Episode 03 — Operators & Operator Precedence](https://github.com/dasun-nimnajith/Cpp-Programming-in-sinhala-SDUAN-Kuppi-Series/tree/main/Episode-03-Operators-OperatorPrecedence)
-* - [Episode 04 — Decision Making (`if`, `if-else`, `else-if` ladder, nested `if`)](./Episode-04-Decision-Making/)
+- [Episode 04 — Decision Making (`if`, `if-else`, `else-if` ladder, nested `if`)](./Episode-04-Decision-Making/)
 
 ## How to Use
 1. Open an episode folder above and click any `.cpp` file to view syntax-highlighted code directly in your browser or phone.
